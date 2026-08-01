@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif">
+  <defs>
+    <linearGradient id="gHead" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1f3a5f"/>
+      <stop offset="1" stop-color="#2f6db3"/>
+    </linearGradient>
+    <linearGradient id="gFoot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2c3e50"/>
+      <stop offset="1" stop-color="#3c8d6e"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="115%" height="125%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#00000022"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2f6db3"/>
+    </marker>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="1600" height="900" fill="#f5f3ee"/>
+
+  <!-- ========== 标题区 ========== -->
+  <rect x="0" y="0" width="1600" height="116" fill="url(#gHead)"/>
+  <text x="800" y="46" font-size="40" font-weight="700" fill="#ffffff" text-anchor="middle">《销售就是会提问》—— 全书知识概览</text>
+  <text x="800" y="74" font-size="17" fill="#d7e3f4" text-anchor="middle">提问销售法 · （日）青木毅 · 天津人民出版社 · 2021 · 187页</text>
+  <rect x="200" y="88" width="1200" height="2" rx="1" fill="#ffffff33"/>
+  <text x="800" y="108" font-size="15.5" fill="#ffd98a" text-anchor="middle">核心命题｜销售的本质不是“把产品卖出去”，而是做客户的好帮手——用提问，让客户自己说出需求。</text>
+
+  <!-- ========== 左栏：转型与原则 ========== -->
+  <text x="40" y="152" font-size="22" font-weight="700" fill="#1f3a5f">① 转型与原则（序章+第3章）</text>
+
+  <!-- 身份转变卡 -->
+  <rect x="40" y="168" width="480" height="120" rx="12" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="60" y="194" font-size="16" font-weight="700" fill="#1f3a5f">身份转变：从“卖”到“帮”</text>
+  <rect x="60" y="208" width="190" height="40" rx="8" fill="#eef2f7"/>
+  <text x="155" y="232" font-size="14.5" fill="#566b84" text-anchor="middle">售货员思维（卖产品）</text>
+  <text x="155" y="250" font-size="12" fill="#8a99ad" text-anchor="middle">“总之卖出去就对了”</text>
+  <path d="M 258 228 L 288 228" stroke="#e08a3c" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="296" y="208" width="200" height="40" rx="8" fill="#e8f3ec"/>
+  <text x="396" y="232" font-size="14.5" fill="#3c8d6e" text-anchor="middle">顾问思维（解问题）</text>
+  <text x="396" y="250" font-size="12" fill="#6f9c82" text-anchor="middle">“帮客户想清楚”</text>
+  <text x="60" y="276" font-size="13" fill="#8a99ad">客户不是被你说服的，是被他自己说服的（p.111）</text>
+
+  <!-- 两大原则卡 -->
+  <rect x="40" y="302" width="480" height="148" rx="12" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="60" y="328" font-size="16" font-weight="700" fill="#1f3a5f">两大原则（提问销售法的“神韵”）</text>
+  <circle cx="72" cy="352" r="11" fill="#2f6db3"/>
+  <text x="72" y="357" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+  <text x="92" y="356" font-size="14.5" fill="#333">销售的本质是<b>为客户提供帮助</b></text>
+  <text x="92" y="374" font-size="12.5" fill="#8a99ad">一切提问围绕“帮他”，而非“卖我”（p.109）</text>
+  <circle cx="72" cy="398" r="11" fill="#e08a3c"/>
+  <text x="72" y="403" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+  <text x="92" y="402" font-size="14.5" fill="#333">人只会<b>按自己的意愿</b>行事</text>
+  <text x="92" y="420" font-size="12.5" fill="#8a99ad">所以“说服”无效，只能“提问引导”（p.111）</text>
+  <rect x="60" y="430" width="436" height="1" fill="#e8e4dc"/>
+  <text x="60" y="446" font-size="12.5" fill="#8a99ad">反面：说服性销售 —— 费尽口舌 · 谦卑 · 强硬 · 恳求（p.111）</text>
+
+  <!-- 行动规律卡 -->
+  <rect x="40" y="464" width="480" height="96" rx="12" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="60" y="490" font-size="16" font-weight="700" fill="#1f3a5f">客户的行动规律</text>
+  <rect x="60" y="500" width="110" height="34" rx="17" fill="#eef2f7"/>
+  <text x="115" y="522" font-size="13.5" fill="#566b84" text-anchor="middle">想法 / 感受</text>
+  <path d="M 172 517 L 198 517" stroke="#2f6db3" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="204" y="500" width="90" height="34" rx="17" fill="#eef2f7"/>
+  <text x="249" y="522" font-size="13.5" fill="#566b84" text-anchor="middle">思考</text>
+  <path d="M 296 517 L 322 517" stroke="#2f6db3" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="328" y="500" width="90" height="34" rx="17" fill="#e8f3ec"/>
+  <text x="373" y="522" font-size="13.5" fill="#3c8d6e" text-anchor="middle">行动</text>
+  <text x="428" y="520" font-size="12.5" fill="#8a99ad">（p.111）</text>
+
+  <!-- 数据警示卡 -->
+  <rect x="40" y="574" width="480" height="86" rx="12" fill="#fdf3f0" stroke="#c0392b" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="60" y="600" font-size="14" font-weight="700" fill="#c0392b">⚠ 证据警示</text>
+  <text x="60" y="622" font-size="13" fill="#7a4a42">· “90% 的潜在客户需要被提问” —— 无数据支撑 [待核实]</text>
+  <text x="60" y="642" font-size="13" fill="#7a4a42">· “3万多名销售验证” —— 作者自述，不可独立验证；对外引用需标注</text>
+
+  <!-- ========== 中栏：提问引擎 ========== -->
+  <text x="560" y="152" font-size="22" font-weight="700" fill="#1f3a5f">② 提问引擎（第3章 · 核心方法）</text>
+
+  <!-- 四步循环卡 -->
+  <rect x="560" y="168" width="480" height="162" rx="12" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="580" y="194" font-size="16" font-weight="700" fill="#1f3a5f">四步提问法（行动步骤）</text>
+  <rect x="580" y="208" width="100" height="52" rx="9" fill="#2f6db3"/>
+  <text x="630" y="232" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">了解现状</text>
+  <text x="630" y="250" font-size="11.5" fill="#cfe0f2" text-anchor="middle">生活方式/思维</text>
+  <path d="M 682 234 L 706 234" stroke="#2f6db3" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="712" y="208" width="100" height="52" rx="9" fill="#3c8d6e"/>
+  <text x="762" y="232" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">挖掘需求</text>
+  <text x="762" y="250" font-size="11.5" fill="#d5eadf" text-anchor="middle">烦恼/期望</text>
+  <path d="M 814 234 L 838 234" stroke="#2f6db3" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="844" y="208" width="100" height="52" rx="9" fill="#e08a3c"/>
+  <text x="894" y="232" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">发现问题</text>
+  <text x="894" y="250" font-size="11.5" fill="#f7e3cd" text-anchor="middle">待解决的痛点</text>
+  <path d="M 946 234 L 970 234" stroke="#2f6db3" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="976" y="208" width="46" height="52" rx="9" fill="#7a5c9e"/>
+  <text x="999" y="226" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">解决</text>
+  <text x="999" y="244" font-size="11.5" fill="#dcd2ea" text-anchor="middle">方案</text>
+  <path d="M 999 260 C 999 288 760 296 630 290 C 610 289 598 272 596 262 L 596 262" stroke="#2f6db3" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <text x="805" y="300" font-size="12.5" fill="#566b84" text-anchor="middle">循环递进：可反复追问，直至客户主动购买（p.113-114）</text>
+
+  <!-- 万能三问卡 -->
+  <rect x="560" y="344" width="480" height="128" rx="12" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="580" y="370" font-size="16" font-weight="700" fill="#1f3a5f">万能“三问”（技巧2 · p.123-125）</text>
+  <circle cx="620" cy="410" r="40" fill="#eef6ff" stroke="#2f6db3" stroke-width="2"/>
+  <text x="620" y="404" font-size="15" font-weight="700" fill="#2f6db3" text-anchor="middle">比如说？</text>
+  <text x="620" y="426" font-size="12" fill="#566b84" text-anchor="middle">展开·具体化</text>
+  <path d="M 662 410 L 682 410" stroke="#2f6db3" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <circle cx="722" cy="410" r="40" fill="#eefaf3" stroke="#3c8d6e" stroke-width="2"/>
+  <text x="722" y="404" font-size="15" font-weight="700" fill="#3c8d6e" text-anchor="middle">为什么？</text>
+  <text x="722" y="426" font-size="12" fill="#566b84" text-anchor="middle">深入·挖动机</text>
+  <path d="M 764 410 L 784 410" stroke="#2f6db3" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <circle cx="824" cy="410" r="40" fill="#fdf6ec" stroke="#e08a3c" stroke-width="2"/>
+  <text x="824" y="404" font-size="15" font-weight="700" fill="#e08a3c" text-anchor="middle">也就是说？</text>
+  <text x="824" y="426" font-size="12" fill="#566b84" text-anchor="middle">确认·推行动</text>
+  <text x="580" y="462" font-size="12.5" fill="#8a99ad">过去的事补一句“后来怎么样了？” · “然后呢？”是最短提问（技巧3）</text>
+
+  <!-- 三关键词卡 -->
+  <rect x="560" y="486" width="480" height="108" rx="12" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="580" y="512" font-size="16" font-weight="700" fill="#1f3a5f">三个关键词（运作模式 · p.116）</text>
+  <rect x="580" y="524" width="138" height="44" rx="8" fill="#eef2f7"/>
+  <text x="649" y="542" font-size="13.5" font-weight="700" fill="#566b84" text-anchor="middle">关注信息</text>
+  <text x="649" y="560" font-size="12" fill="#8a99ad" text-anchor="middle">= 抱有好感</text>
+  <path d="M 720 546 L 744 546" stroke="#2f6db3" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="750" y="524" width="138" height="44" rx="8" fill="#eef2f7"/>
+  <text x="819" y="542" font-size="13.5" font-weight="700" fill="#566b84" text-anchor="middle">收集信息</text>
+  <text x="819" y="560" font-size="12" fill="#8a99ad" text-anchor="middle">= 进行提问</text>
+  <path d="M 890 546 L 914 546" stroke="#2f6db3" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="920" y="524" width="96" height="44" rx="8" fill="#e8f3ec"/>
+  <text x="968" y="542" font-size="13.5" font-weight="700" fill="#3c8d6e" text-anchor="middle">掌握信息</text>
+  <text x="968" y="560" font-size="12" fill="#6f9c82" text-anchor="middle">= 表示认同</text>
+
+  <!-- 运作模式说明 -->
+  <rect x="560" y="608" width="480" height="52" rx="12" fill="#eef6ff" filter="url(#shadow)"/>
+  <text x="580" y="630" font-size="13.5" fill="#2f6db3">运作模式：螺旋循环递进 —— 客户购买意愿 ↑ ＋ 销售“帮客户”意识 ↑</text>
+  <text x="580" y="650" font-size="12.5" fill="#6b85a3">直到客户做出主动购买的行动（p.116-119）</text>
+
+  <!-- ========== 右栏：技巧与落地 ========== -->
+  <text x="1080" y="152" font-size="22" font-weight="700" fill="#1f3a5f">③ 武器库与应用（第4-5章）</text>
+
+  <!-- 两大目的卡 -->
+  <rect x="1080" y="168" width="480" height="126" rx="12" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="1100" y="194" font-size="16" font-weight="700" fill="#1f3a5f">提问的两大目的（第3章）</text>
+  <circle cx="1112" cy="216" r="9" fill="#2f6db3"/>
+  <text x="1112" y="220" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+  <text x="1130" y="220" font-size="13.5" fill="#333">了解“生活方式＋思维模式” → 创造<b>签单氛围</b></text>
+  <circle cx="1112" cy="248" r="9" fill="#e08a3c"/>
+  <text x="1112" y="252" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+  <text x="1130" y="252" font-size="13.5" fill="#333">了解“现状＋烦恼与需求” → 增强<b>签单信念</b></text>
+  <text x="1100" y="282" font-size="12.5" fill="#8a99ad">建立关系从“为客户分忧”开始（p.72-76）</text>
+
+  <!-- 20 技巧卡 -->
+  <rect x="1080" y="308" width="480" height="252" rx="12" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="1100" y="334" font-size="16" font-weight="700" fill="#1f3a5f">20 个提问技巧（第4章 · 分组速览）</text>
+  <rect x="1100" y="348" width="440" height="38" rx="7" fill="#eef6ff"/>
+  <text x="1116" y="372" font-size="13" fill="#2f6db3">切入：1 选切入点 · 3 越短越好 · 4 敢问“为何愿意见我” · 10 把控节奏</text>
+  <rect x="1100" y="392" width="440" height="38" rx="7" fill="#eefaf3"/>
+  <text x="1116" y="416" font-size="13" fill="#3c8d6e">深入：2 万能三问 · 5 无禁忌 · 6 别替客户下结论 · 7 表达同感 · 8 共鸣分享</text>
+  <rect x="1100" y="436" width="440" height="38" rx="7" fill="#fdf6ec"/>
+  <text x="1116" y="460" font-size="13" fill="#b06a1f">应对：9 被拒先理解再切题 · 13 顾问不需微笑 · 14 专注反应 · 15 放下面子</text>
+  <text x="1116" y="480" font-size="12.5" fill="#b06a1f">　　　16 巧吸引 · 17 签单平常心 · 11 稳步推进 · 12 低价产品</text>
+  <rect x="1100" y="490" width="440" height="38" rx="7" fill="#f3edf9"/>
+  <text x="1116" y="514" font-size="13" fill="#7a5c9e">收尾：18 练习7步 · 19 售后建信念 · 20 售后跟踪才是销售的开始</text>
+  <text x="1100" y="548" font-size="12.5" fill="#8a99ad">※ 分组为便于速记的整理，原书按 1-20 顺序（p.121-148）</text>
+
+  <!-- 7误区+练习卡 -->
+  <rect x="1080" y="574" width="480" height="86" rx="12" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="1100" y="600" font-size="14.5" font-weight="700" fill="#1f3a5f">第二章：7 大误区 → 7 条建议</text>
+  <text x="1100" y="622" font-size="12.5" fill="#566b84">销售前期（拉近距离）· 提案环节（介绍产品）· 签单时刻（下决心）</text>
+  <text x="1100" y="642" font-size="12.5" fill="#566b84">例：误区“销售要有活力”→ 建议“重要的是亲和力与信任感”（p.48-69）</text>
+
+  <!-- 练习7步 -->
+  <rect x="1080" y="674" width="480" height="52" rx="12" fill="#eef6ff" filter="url(#shadow)"/>
+  <text x="1100" y="696" font-size="13.5" fill="#2f6db3">练习 7 步（技巧18）：编脚本→查流程→录音自查→改稿→背诵→单人角色扮演→复盘</text>
+  <text x="1100" y="716" font-size="12.5" fill="#6b85a3">→ 可直接由 AI 销售陪练承接（见《10_AI销售陪练概念.md》）</text>
+
+  <!-- ========== 底部：章节结构 ========== -->
+  <rect x="0" y="806" width="1600" height="94" fill="url(#gFoot)"/>
+  <text x="40" y="834" font-size="15" font-weight="700" fill="#ffffff">全书结构：</text>
+  <rect x="150" y="818" width="118" height="36" rx="8" fill="#ffffff22"/>
+  <text x="209" y="840" font-size="12.5" fill="#fff" text-anchor="middle">序章·在卖什么</text>
+  <path d="M 270 836 L 284 836" stroke="#fff8" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="290" y="818" width="118" height="36" rx="8" fill="#ffffff22"/>
+  <text x="349" y="840" font-size="12.5" fill="#fff" text-anchor="middle">第1章·本质</text>
+  <path d="M 410 836 L 424 836" stroke="#fff8" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="430" y="818" width="118" height="36" rx="8" fill="#ffffff22"/>
+  <text x="489" y="840" font-size="12.5" fill="#fff" text-anchor="middle">第2章·7误区</text>
+  <path d="M 550 836 L 564 836" stroke="#fff8" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="570" y="818" width="118" height="36" rx="8" fill="#ffd98a33"/>
+  <text x="629" y="840" font-size="12.5" fill="#ffd98a" text-anchor="middle">★第3章·方法</text>
+  <path d="M 690 836 L 704 836" stroke="#fff8" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="710" y="818" width="118" height="36" rx="8" fill="#ffd98a33"/>
+  <text x="769" y="840" font-size="12.5" fill="#ffd98a" text-anchor="middle">★第4章·技巧</text>
+  <path d="M 830 836 L 844 836" stroke="#fff8" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="850" y="818" width="118" height="36" rx="8" fill="#ffffff22"/>
+  <text x="909" y="840" font-size="12.5" fill="#fff" text-anchor="middle">第5章·赋能</text>
+  <path d="M 970 836 L 984 836" stroke="#fff8" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="990" y="818" width="80" height="36" rx="8" fill="#ffffff22"/>
+  <text x="1030" y="840" font-size="12.5" fill="#fff" text-anchor="middle">后记</text>
+  <text x="1080" y="840" font-size="13" fill="#bfe3cf">阅读建议：精读 ★第3、4章 · 序章可略读 · 图片(753个)未提取</text>
+  <text x="1080" y="864" font-size="12" fill="#8fb3a0">图源：青木毅《销售就是会提问》天津人民出版社2021 · 页码为原书页 · 本图由 Question-to-Book OS 生成</text>
+  <text x="1500" y="866" font-size="12" fill="#8fb3a0">16:9 · 2026-08-01</text>
+</svg>
